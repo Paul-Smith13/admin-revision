@@ -1,0 +1,43 @@
+{
+  "title": "Command word sorter",
+  "instructions": "Which command word was this answer written for? (These are the 5 command words in SQA's Higher Admin and IT marking instructions.)",
+  "bins": [
+    {"name": "Outline", "tip": "OUTLINE: short, separate statements. 1 mark each. No development marks."},
+    {"name": "Describe", "tip": "DESCRIBE: factual points about features. +1 for developing a point or giving an example."},
+    {"name": "Discuss", "tip": "DISCUSS: points with discussion of what they lead to, often both sides."},
+    {"name": "Justify", "tip": "JUSTIFY: good reasons for a choice or decision: 'because... this means...'."},
+    {"name": "Compare", "tip": "COMPARE: the same point for both things: 'whereas' or 'both'."}
+  ],
+  "items": [
+    {"id": "S01", "text": "Measurable: the target can be counted, so you know if it has been met.", "answer": "Outline",
+     "why": "One short statement per mark. SMART targets were an Outline question in SQA 2026 Q7."},
+    {"id": "S02", "text": "Hacking: accessing a computer system without permission is illegal.", "answer": "Outline",
+     "why": "A brief statement of one offence. SQA 2025 Q9 asked you to outline 2 offences."},
+    {"id": "S03", "text": "A focus group gives instant feedback, whereas an online survey takes time for customers to complete and staff to collate.", "answer": "Compare",
+     "why": "The same point (speed of feedback) for both methods, joined with 'whereas'."},
+    {"id": "S04", "text": "Both formal minutes and action minutes record who was present at the meeting.", "answer": "Compare",
+     "why": "A similarity counts as a comparison too. Start it with 'Both'."},
+    {"id": "S05", "text": "Written communication gives a permanent record, whereas verbal communication leaves no lasting record and can be forgotten.", "answer": "Compare",
+     "why": "One point (keeping a record), two sides. This is from the style of SQA 2026 Q3."},
+    {"id": "S06", "text": "An agenda should be sent out because it lets attendees prepare. This means the discussions are more focused and decisions are made faster.", "answer": "Justify",
+     "why": "A reason FOR using the document ('because'), then a development ('This means')."},
+    {"id": "S07", "text": "Delegating is important because it frees the manager to focus on more important tasks, so deadlines are more likely to be met.", "answer": "Justify",
+     "why": "Gives a reason the decision is a good one, then develops it."},
+    {"id": "S08", "text": "An open plan office is a good choice because staff can share equipment such as printers, which reduces the cost of buying extra machines.", "answer": "Justify",
+     "why": "A reason supporting the decision, with a specific cost saving (SQA does not accept just 'saves costs')."},
+    {"id": "S09", "text": "Video conferencing lets staff join from any location, which saves travel costs. However, it depends on everyone having a reliable internet connection, or people get cut off.", "answer": "Discuss",
+     "why": "Points with what they lead to, on BOTH sides (advantages and disadvantages)."},
+    {"id": "S10", "text": "A strong leader can delegate effectively by matching tasks to team members' skills. This improves the quality of work and lets the leader focus on bigger issues.", "answer": "Discuss",
+     "why": "A point that is more than naming, then developed with its effects."},
+    {"id": "S11", "text": "Social media lets a business reply to customers quickly, which can improve its reputation, but negative comments are public and can put off new customers.", "answer": "Discuss",
+     "why": "Discussion of effects for and against."},
+    {"id": "S12", "text": "A buddy system pairs a new employee with a more experienced colleague at the same level. The buddy can be asked for help, for example when using the new database.", "answer": "Describe",
+     "why": "A factual point about the feature, then an example for the development mark."},
+    {"id": "S13", "text": "Adjustable chairs and desks can be set to suit each worker, which reduces the risk of back pain.", "answer": "Describe",
+     "why": "Describes an aspect of an ergonomic office and develops it. Just naming 'chairs' would get nothing."},
+    {"id": "S14", "text": "A section break splits a document into parts, so the cover page can be portrait while the table pages are landscape.", "answer": "Describe",
+     "why": "Says what the feature does, with an example. SQA 2024 Q6(b)."},
+    {"id": "S15", "text": "Job share: two people split the hours and duties of one full-time job.", "answer": "Outline",
+     "why": "A single brief statement, which is all an Outline mark needs."}
+  ]
+}

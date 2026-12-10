@@ -230,3 +230,17 @@ ul.plain li { margin: 4px 0; }
   .stack td:first-child { padding-inline-start: 0; font-weight: 600; }
   .stack td:first-child::before { display: none; }
 }
+
+/* Topic map: one row per topic, like levels in a game. */
+.levels .btn.level { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 12px; text-align: left; }
+.levels .btn.level > .stars { color: var(--amber-ink); font-weight: 700; }
+.levels .lname span { color: var(--muted); font-weight: 500; white-space: normal; }
+.lnum { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--sel-bg); color: var(--sel-ink); font-weight: 700; }
+.lname { font-weight: 600; }
+.stars { font-size: 22px; letter-spacing: 2px; white-space: nowrap; }
+.tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 99px; background: var(--lime, #e6f5c8); color: #00463c; font-size: 12px; font-weight: 700; vertical-align: middle; }
+
+/* Shown while Python starts up in the browser. */
+.loading-dots::after { content: ""; animation: dots 1.2s steps(4, end) infinite; }
+@keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
+@media (prefers-reduced-motion: reduce) { .loading-dots::after { animation: none; content: "..."; } }

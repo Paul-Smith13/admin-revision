@@ -1,0 +1,28 @@
+{
+ "files": {
+  "./engine/__init__.py": "./engine/__init__.py",
+  "./engine/config.py": "./engine/config.py",
+  "./engine/content.py": "./engine/content.py",
+  "./engine/game.py": "./engine/game.py",
+  "./engine/marking.py": "./engine/marking.py",
+  "./engine/progress.py": "./engine/progress.py",
+  "./engine/revision.py": "./engine/revision.py",
+  "./engine/scheduler.py": "./engine/scheduler.py",
+  "./engine/session.py": "./engine/session.py",
+  "./engine/subject.py": "./engine/subject.py",
+  "./webapp/__init__.py": "./webapp/__init__.py",
+  "./webapp/app.py": "./webapp/app.py",
+  "./webapp/storage.py": "./webapp/storage.py",
+  "./content/marking.json": "./content/marking.json",
+  "./content/questions/exam_questions.json": "./content/questions/exam_questions.json",
+  "./content/questions/exam_questions_practice.json": "./content/questions/exam_questions_practice.json",
+  "./content/questions/flashcards.json": "./content/questions/flashcards.json",
+  "./content/questions/flashcards_it.json": "./content/questions/flashcards_it.json",
+  "./content/questions/flashcards_skills.json": "./content/questions/flashcards_skills.json",
+  "./content/questions/mcqs.json": "./content/questions/mcqs.json",
+  "./content/questions/mcqs_it.json": "./content/questions/mcqs_it.json",
+  "./content/revision_topics.json": "./content/revision_topics.json",
+  "./content/sorter.json": "./content/sorter.json",
+  "./content/subject.json": "./content/subject.json"
+ }
+}

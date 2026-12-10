@@ -1,0 +1,22 @@
+{
+  "command_words": {
+    "outline": "OUTLINE: short, separate statements. 1 mark each. There are NO development marks, so don't expand. Write more separate points instead.",
+    "describe": "DESCRIBE: make relevant factual points (features or characteristics). 1 mark per point, and +1 if you develop it or give an example.",
+    "discuss": "DISCUSS: more than naming. Each point needs some discussion (what it leads to, why it matters). +1 for developing it or giving an example. If it says advantages AND disadvantages, or employee AND organisation, cover both.",
+    "justify": "JUSTIFY: give good REASONS for the choice or decision. '...because... This means...'. +1 for developing a reason.",
+    "compare": "COMPARE: 1 mark per point of comparison. Compare the SAME point for both: 'X... whereas Y...' or 'Both...'. Never just describe one, then the other."
+  },
+  "ignore_words": [
+    "organisation",
+    "organisations",
+    "employee",
+    "employees",
+    "staff",
+    "administrative",
+    "assistant",
+    "senior",
+    "information",
+    "business",
+    "company"
+  ]
+}

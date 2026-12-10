@@ -1,0 +1,170 @@
+[
+  {"id": "P-SPR-01", "topic": "Spreadsheets", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Describe the use of the following spreadsheet functions: VLOOKUP; COUNTIF.",
+   "must": "Say what each function DOES, with an example. Cover both.",
+   "points": [
+     {"point": "VLOOKUP searches the first column of a vertical table for a value", "develop": "and returns the matching value from another column, e.g. a product's price from its code"},
+     {"point": "VLOOKUP with FALSE finds an exact match only"},
+     {"point": "COUNTIF counts how many cells in a range meet one condition", "develop": "e.g. how many customers live in Glasgow"}
+   ]},
+  {"id": "P-SPR-02", "topic": "Spreadsheets", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Justify the use of absolute cell references and named ranges when creating spreadsheet formulae.",
+   "points": [
+     {"point": "An absolute reference stays locked when a formula is copied", "develop": "so every copy still points to, e.g., the VAT rate cell and gives the right answer"},
+     {"point": "Lookup tables and COUNTIF/SUMIF ranges must be locked", "develop": "or the range moves down when copied and results are wrong"},
+     {"point": "Named ranges make formulae easier to read and understand, e.g. =B4*VAT"},
+     {"point": "Named ranges are automatically absolute, so they lock the correct cells when copied"}
+   ]},
+  {"id": "P-SPR-03", "topic": "Spreadsheets", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Discuss the use of pivot tables and charts when presenting spreadsheet data to managers.",
+   "points": [
+     {"point": "A pivot table summarises large amounts of data", "develop": "e.g. total sales for each region, so managers see key figures quickly"},
+     {"point": "Pivot tables can group data and calculate totals, counts or averages without writing formulae"},
+     {"point": "A chart shows data graphically", "develop": "so trends and comparisons are seen at a glance"},
+     {"point": "Charts must suit the data, e.g. a line chart for trends over time"},
+     {"point": "Charts can be dynamically linked into a report so they update when figures change"}
+   ]},
+  {"id": "P-SPR-04", "topic": "Spreadsheets", "marks": 3, "source": "Practice question (SQA style)",
+   "question": "Outline the use of the following spreadsheet features: conditional formatting; filtering; subtotalling.",
+   "must": "No development marks. One statement for each feature.",
+   "points": [
+     {"point": "Conditional formatting automatically changes a cell's format when its value meets a rule, e.g. low stock in red"},
+     {"point": "Filtering shows only the rows that meet chosen criteria and hides the rest"},
+     {"point": "Subtotalling inserts totals for each group of sorted data and a grand total"}
+   ]},
+  {"id": "P-SPR-05", "topic": "Spreadsheets", "marks": 2, "source": "Practice question (SQA style)",
+   "question": "Compare a VLOOKUP function with a nested IF function.",
+   "points": [
+     {"point": "Both return a result that depends on the value in a cell"},
+     {"point": "A VLOOKUP gets its answer from a table, whereas a nested IF has the conditions written inside the formula"},
+     {"point": "A VLOOKUP stays short however many options there are, whereas a nested IF gets long and is easier to get wrong"},
+     {"point": "A VLOOKUP updates if the table changes, whereas a nested IF must be edited (unless it uses cell references)"}
+   ]},
+  {"id": "P-DBS-01", "topic": "Databases", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Describe the use of primary keys, foreign keys and relationships in a relational database.",
+   "points": [
+     {"point": "A primary key uniquely identifies each record in a table", "develop": "e.g. Customer ID, so no two customers are confused"},
+     {"point": "A foreign key is the primary key of another table", "develop": "and creates the link between the tables"},
+     {"point": "A one-to-many relationship links one record to many in another table, e.g. one customer to many bookings"},
+     {"point": "Data is entered once and not repeated, reducing errors"}
+   ]},
+  {"id": "P-DBS-02", "topic": "Databases", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Justify the use of database reports rather than printing the table.",
+   "points": [
+     {"point": "Records can be grouped, e.g. by event", "develop": "so similar data is together and easy to read"},
+     {"point": "Summary calculations such as totals and counts can be added for each group"},
+     {"point": "Report and page headers and footers, titles and graphics make it look professional"},
+     {"point": "Only the fields needed are shown, in a sensible order, with edited field names"}
+   ]},
+  {"id": "P-DBS-03", "topic": "Databases", "marks": 3, "source": "Practice question (SQA style)",
+   "question": "Outline ways criteria can be used to search a database.",
+   "must": "No development marks.",
+   "points": [
+     {"point": "AND: records must meet all the criteria"},
+     {"point": "OR: records can meet any of the criteria"},
+     {"point": "Wildcards (*) find text anywhere in a field"},
+     {"point": "Between ... And finds a range of numbers, dates or letters"},
+     {"point": "Greater than / less than with numbers, dates or text"},
+     {"point": "Is Null / Is Not Null finds empty or filled fields"}
+   ]},
+  {"id": "P-WPR-01", "topic": "Word Processing", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Describe features of word processing that could be used to create a professional business report.",
+   "points": [
+     {"point": "Heading styles from the style gallery", "develop": "keep the report consistent and create an automatic table of contents"},
+     {"point": "Headers and footers with page numbers", "develop": "and a different first page so the cover has no number"},
+     {"point": "Section breaks allow landscape pages for wide tables"},
+     {"point": "Footnotes or endnotes reference sources"},
+     {"point": "A linked spreadsheet chart updates when figures change"},
+     {"point": "A DRAFT watermark until the report is approved"}
+   ]},
+  {"id": "P-WPR-02", "topic": "Word Processing", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Discuss the use of mail merge when inviting delegates to an event.",
+   "points": [
+     {"point": "One standard letter is combined with a data source", "develop": "creating personalised invitations quickly"},
+     {"point": "Data can come from a database, spreadsheet or word-processing table"},
+     {"point": "Records can be filtered", "develop": "e.g. only delegates who have not yet replied"},
+     {"point": "Labels and name badges can be produced from the same data"},
+     {"point": "It reduces errors, as names and addresses aren't retyped"}
+   ]},
+  {"id": "P-WPR-03", "topic": "Word Processing", "marks": 3, "source": "Practice question (SQA style)",
+   "question": "Justify the use of an electronic form rather than a paper form.",
+   "points": [
+     {"point": "It can be completed and returned by e-mail, saving postage and time"},
+     {"point": "Drop-down lists and check boxes make it quick to complete and keep answers consistent"},
+     {"point": "Protecting the form means users can only fill in the fields", "develop": "so the layout can't be changed by mistake"},
+     {"point": "Answers are typed so there are no problems reading handwriting"}
+   ]},
+  {"id": "P-PRE-01", "topic": "Presentations, E-mail & E-diary", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Describe e-mail features that help an administrator manage their inbox.",
+   "points": [
+     {"point": "Folders organise e-mails by topic or sender"},
+     {"point": "Rules move or flag messages automatically", "develop": "e.g. all e-mails from a supplier go into its folder"},
+     {"point": "Automated replies tell senders when you are out of the office and who to contact"},
+     {"point": "Mailing lists send one e-mail to a whole group quickly"},
+     {"point": "Flags and priority mark important messages to deal with first"}
+   ]},
+  {"id": "P-PRE-02", "topic": "Presentations, E-mail & E-diary", "marks": 3, "source": "Practice question (SQA style)",
+   "question": "Outline ways a presentation can be printed.",
+   "must": "No development marks.",
+   "points": [
+     {"point": "Full page slides: one slide per page"},
+     {"point": "Notes pages: each slide with its speaker notes"},
+     {"point": "Outline view: just the text of the slides"},
+     {"point": "Handouts: several slides per page, often with lines for notes"}
+   ]},
+  {"id": "P-PRE-03", "topic": "Presentations, E-mail & E-diary", "marks": 3, "source": "Practice question (SQA style)",
+   "question": "Justify the use of BCC when e-mailing all of an organisation's customers.",
+   "points": [
+     {"point": "BCC hides each recipient's e-mail address from the others", "develop": "so customers' personal data isn't shared"},
+     {"point": "It avoids a data breach under UK GDPR", "develop": "and the fines and bad publicity that could follow"},
+     {"point": "It stops customers replying to everyone"},
+     {"point": "It keeps the customer list confidential from competitors"}
+   ]},
+  {"id": "P-ROL-01", "topic": "Role of the Administrator", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Compare the role of an Administrative Assistant with that of a Senior Administrative Assistant.",
+   "points": [
+     {"point": "Both support the organisation's managers with administrative tasks"},
+     {"point": "An Administrative Assistant carries out routine tasks whereas a Senior Administrative Assistant supervises and delegates them"},
+     {"point": "An Administrative Assistant follows office procedures whereas a Senior Administrative Assistant develops them"},
+     {"point": "An Administrative Assistant is trained whereas a Senior Administrative Assistant trains new staff"},
+     {"point": "A Senior Administrative Assistant checks the quality of the Administrative Assistants' work"}
+   ]},
+  {"id": "P-ROL-02", "topic": "Role of the Administrator", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Describe the supervisory skills needed by a Senior Administrative Assistant: planning, delegating, organising, directing and controlling.",
+   "points": [
+     {"point": "Planning: deciding what needs to be done and setting targets", "develop": "using aids such as action plans or Gantt charts"},
+     {"point": "Delegating: giving tasks to suitable staff", "develop": "freeing time for more important work"},
+     {"point": "Organising: making sure resources and staff are in place"},
+     {"point": "Directing: instructing and motivating staff"},
+     {"point": "Controlling: checking progress against targets and correcting problems"}
+   ]},
+  {"id": "P-SEC-01", "topic": "Security & File Management", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Describe physical measures an organisation could use to keep confidential information secure.",
+   "must": "Physical measures, not passwords or software.",
+   "points": [
+     {"point": "Locked filing cabinets and drawers", "develop": "so confidential papers and laptops are locked away overnight"},
+     {"point": "A clear desk policy"},
+     {"point": "Keypads, swipe cards or ID badges on doors to restricted areas"},
+     {"point": "CCTV and security staff"},
+     {"point": "Shredding confidential waste"},
+     {"point": "Private rooms for confidential conversations such as appraisals"}
+   ]},
+  {"id": "P-LEG-01", "topic": "Workplace Legislation", "marks": 4, "source": "Practice question (SQA style)",
+   "question": "Describe the main provisions of the Copyright, Designs and Patents Act 1988 that affect an organisation.",
+   "points": [
+     {"point": "Original work such as text, images, music and software is protected from being copied without permission"},
+     {"point": "Copyright is automatic", "develop": "and for most work lasts 70 years after the creator's death"},
+     {"point": "Software must be licensed for each user", "develop": "so installing one copy on many computers is illegal"},
+     {"point": "Staff must not use images or text from the internet without permission or a licence"},
+     {"point": "Limited copying for private study or research is allowed if acknowledged"}
+   ]},
+  {"id": "P-LEG-02", "topic": "Workplace Legislation", "marks": 5, "source": "Practice question (SQA style)",
+   "question": "Describe the main provisions of the Health and Safety (Display Screen Equipment) Regulations 1992.",
+   "points": [
+     {"point": "Employers must assess workstations of regular screen users", "develop": "and reduce the risks found"},
+     {"point": "Workstations need adjustable chairs and screens that tilt and are free from glare"},
+     {"point": "Work must be planned to include breaks or changes of activity"},
+     {"point": "Employees can ask for an eye test", "develop": "paid for by the employer, plus glasses if needed for screen work"},
+     {"point": "Employers must give training and information on using the workstation safely"}
+   ]}
+]

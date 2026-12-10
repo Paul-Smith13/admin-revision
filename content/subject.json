@@ -1,0 +1,84 @@
+{
+  "title": "Higher Admin & IT Revision",
+  "exam_name": "SQA exam",
+  "exam_date": "2027-04-27",
+  "after_exam_message": "Exam done. Whatever happened, you put the work in. Well played.",
+  "topics": [
+    "Role of the Administrator",
+    "Time & Task Management",
+    "Effective Teams",
+    "Workplace Legislation",
+    "Office & Working Practices",
+    "Security & File Management",
+    "Customer Care",
+    "Meetings & Events",
+    "Communication & Research",
+    "Spreadsheets",
+    "Databases",
+    "Word Processing",
+    "Presentations, E-mail & E-diary",
+    "Exam Skills"
+  ],
+  "opt_in_topics": [
+    "Exam Skills"
+  ],
+  "not_key_terms": [
+    "Spot it"
+  ],
+  "search_hint": "Nothing found. Try a shorter word, e.g. 'GDPR', 'Gantt', 'lookup' or 'agenda'.",
+  "encouragement": [
+    "Nice one. Every session moves weak cards up a box.",
+    "Done! The ones you missed come back first next time.",
+    "Good work. Short and often beats one giant cram.",
+    "Session complete. That's time and task management in action.",
+    "Another session in the bank. Little and often wins.",
+    "Well played. Missed cards are not failures, they're your to-do list."
+  ],
+  "links": [
+    {
+      "name": "Higher Administration and IT: official course page",
+      "url": "https://www.sqa.org.uk/sqa/47918.html",
+      "note": "The official page from SQA (now Qualifications Scotland): course spec, specimen paper and course reports."
+    },
+    {
+      "name": "Official past papers and marking instructions (last 5 years)",
+      "url": "https://www.sqa.org.uk/pastpapers/findpastpaper.htm?subject=Administration+and+IT&level=NH",
+      "note": "Real exams with the marking instructions. Every question from 2022 to 2026 is also in this app."
+    },
+    {
+      "name": "Higher Admin and IT course specification (PDF)",
+      "url": "https://www.sqa.org.uk/sqa/files_ccc/higher-course-spec-ait.pdf",
+      "note": "Pages 4 to 7 list everything the exam and assignment can test. Pages 16 to 34 give the detail."
+    },
+    {
+      "name": "Specimen question paper with marking instructions (PDF)",
+      "url": "https://www.sqa.org.uk/files_ccc/HigherSQPAdministrationandIT.pdf",
+      "note": "A full practice paper written by SQA, with how it would be marked."
+    },
+    {
+      "name": "2026 course report: what examiners said (PDF)",
+      "url": "https://www.sqa.org.uk/sqa/files_ccc/2026-h-course-report-ait.pdf",
+      "note": "Weak spots: team stages, ergonomics (describe, don't just name), complaints procedures, Freedom of Information."
+    },
+    {
+      "name": "2025 course report: what examiners said (PDF)",
+      "url": "https://www.sqa.org.uk/sqa/files_ccc/2025-h-course-report-admin-it.pdf",
+      "note": "Main lessons: solve each case-study issue once, know meeting documents, start nested IFs with the biggest value."
+    },
+    {
+      "name": "2027 exam timetable (PDF)",
+      "url": "https://www.sqa.org.uk/sqa/files_ccc/nq-2027-exam-timetable.pdf",
+      "note": "Higher Admin and IT: Tuesday 27 April 2027, 1:00pm to 2:30pm."
+    },
+    {
+      "name": "Understanding Standards: Higher Administration and IT",
+      "url": "https://www.understandingstandards.org.uk/Subjects/Administration/higher",
+      "note": "Real candidate answers with examiner comments explaining the marks. The 2026 report recommends it."
+    },
+    {
+      "name": "ICO: UK GDPR guide for organisations",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/",
+      "note": "The official regulator's plain-English guide to data protection."
+    }
+  ]
+}

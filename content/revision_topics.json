@@ -1,0 +1,78 @@
+{
+  "units": [
+    {"topic": "Role of the Administrator", "name": "Role of the Administrator", "groups": [
+      {"name": "The two roles", "pattern": "^(senior )?administrative assistant$|duties of"},
+      {"name": "Recruitment documents", "pattern": "job description|person specification"},
+      {"name": "Skills and importance", "pattern": "."}
+    ]},
+    {"topic": "Time & Task Management", "name": "Time & Task Management", "groups": [
+      {"name": "Planning aids", "pattern": "to-do|priorities list|action plan|gantt|e-diary|personal development|smart"},
+      {"name": "Time stealers", "pattern": "time steal"},
+      {"name": "Monitoring progress", "pattern": "monitor|buddy|appraisal|double check|sample check"},
+      {"name": "Benefits, consequences and delegation", "pattern": "."}
+    ]},
+    {"topic": "Effective Teams", "name": "Effective Teams", "groups": [
+      {"name": "Team formation (Tuckman)", "pattern": "tuckman|^forming|^storming|^norming|^performing|^adjourning"},
+      {"name": "Belbin team roles", "pattern": "belbin"},
+      {"name": "Features, skills and benefits", "pattern": "."}
+    ]},
+    {"topic": "Workplace Legislation", "name": "Workplace Legislation", "groups": [
+      {"name": "Health and safety", "pattern": "health|safety|risk assessment|first.aid|fire|display screen|employer|employee|improvement notice"},
+      {"name": "Other laws", "pattern": "computer misuse|freedom of information|foi|copyright"},
+      {"name": "Data protection (UK GDPR)", "pattern": "gdpr|data subject|data breach"},
+      {"name": "Training staff", "pattern": "."}
+    ]},
+    {"topic": "Office & Working Practices", "name": "Office & Working Practices", "groups": [
+      {"name": "Office layout", "pattern": "open plan|cellular|hot-desk|breakout|clear desk"},
+      {"name": "Ergonomics", "pattern": "ergonomic"},
+      {"name": "Flexible working", "pattern": "flexible|homeworking|job share|flexitime|compressed|technology that enables"},
+      {"name": "Morale and wellbeing", "pattern": "."}
+    ]},
+    {"topic": "Security & File Management", "name": "Security & File Management", "groups": [
+      {"name": "Keeping data secure", "pattern": "confidential|security|encryption|firewall|access level|ransomware|two-factor|failing to keep"},
+      {"name": "File management", "pattern": "file|naming|version|housekeeping|backup|read-only"},
+      {"name": "Networks and storage", "pattern": "."}
+    ]},
+    {"topic": "Customer Care", "name": "Customer Care", "groups": [
+      {"name": "Customer care policy", "pattern": "^customer care$|policy|mission|vision|service standard|complaints procedure|loyalty"},
+      {"name": "Monitoring and evaluating", "pattern": "research|survey|focus group|mystery|suggestion|websites|social media|faq"},
+      {"name": "Benefits and consequences", "pattern": "."}
+    ]},
+    {"topic": "Meetings & Events", "name": "Meetings & Events", "groups": [
+      {"name": "Meeting documents", "pattern": "notice of meeting|agenda|minutes|evaluation form|itinerary"},
+      {"name": "Roles and duties", "pattern": "chairperson|admin assistant"},
+      {"name": "Meeting terms", "pattern": "quorum|aocb|matters arising|motion|casting vote"},
+      {"name": "Planning events", "pattern": "."}
+    ]},
+    {"topic": "Communication & Research", "name": "Communication & Research", "groups": [
+      {"name": "Research and reliable information", "pattern": "reliab|primary|research"},
+      {"name": "Barriers", "pattern": "barrier"},
+      {"name": "Communication methods", "pattern": "."}
+    ]},
+    {"topic": "Spreadsheets", "name": "Spreadsheets", "groups": [
+      {"name": "Lookups and IFs", "pattern": "lookup|\\bif\\b|nested"},
+      {"name": "Functions", "pattern": "countif|sumif|counta|countblank|round|percentage"},
+      {"name": "Cell references", "pattern": "absolute|named"},
+      {"name": "Analysing and presenting data", "pattern": "."}
+    ]},
+    {"topic": "Databases", "name": "Databases", "groups": [
+      {"name": "Structure", "pattern": "relational|primary key|foreign key|relationship|validation"},
+      {"name": "Queries", "pattern": "query|criteria|wildcard|between|operator|calculated"},
+      {"name": "Forms, reports and exporting", "pattern": "."}
+    ]},
+    {"topic": "Word Processing", "name": "Word Processing", "groups": [
+      {"name": "Page layout", "pattern": "break|header|footer|first page|watermark|printing"},
+      {"name": "References", "pattern": "contents|footnote|bookmark|style"},
+      {"name": "Documents, forms and merging", "pattern": "."}
+    ]},
+    {"topic": "Presentations, E-mail & E-diary", "name": "Presentations, E-mail & E-diary", "groups": [
+      {"name": "Presentations", "pattern": "slide|speaker|hyperlink|animation|loop|presentation|multimedia"},
+      {"name": "E-mail", "pattern": "mail|cc and bcc|automated"},
+      {"name": "E-diary", "pattern": "."}
+    ]},
+    {"topic": "Exam Skills", "name": "Exam Skills", "groups": [
+      {"name": "Command words", "pattern": "command word"},
+      {"name": "Exam and assignment technique", "pattern": "."}
+    ]}
+  ]
+}

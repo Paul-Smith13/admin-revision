@@ -6,20 +6,23 @@
 <title>Higher Admin &amp; IT Revision</title>
 <meta name="claude:search" content="A revision app for SQA Higher Administration and IT. You practise with flashcards, multiple choice and real past-paper exam questions marked against the marking scheme, and it tracks strong and weak topics. A deep green study dashboard with big buttons, a countdown to the exam and a command word sorting game.">
 <meta name="apple-mobile-web-app-title" content="Admin Revision">
-<meta name="app-build" content="2026-12-10 15:40">
+<meta name="app-build" content="2026-12-10 17:51">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<!-- PyScript runs Python in the browser. All of this app's code is Python: see main.py. -->
+<link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main id="app">
   <section class="band hero">
     <h1>Higher Admin &amp; IT</h1>
-    <p class="count" id="loading">Loading the questions...</p>
+    <p class="count" id="loading"><span class="loading-dots">Starting up</span></p>
+    <p class="small">The first time can take a while on mobile data. After that it opens quicker.</p>
   </section>
 </main>
-<script src="logic.js"></script>
-<script src="app.js"></script>
+<script type="py" src="main.py" config="pyscript.json"></script>
 </body>
 </html>
