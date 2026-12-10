@@ -1,0 +1,498 @@
+{
+ "subject": {
+  "title": "Higher Admin & IT Revision",
+  "exam_name": "SQA exam",
+  "exam_date": "2027-04-27",
+  "after_exam_message": "Exam done. Whatever happened, you put the work in. Well played.",
+  "topics": [
+   "Role of the Administrator",
+   "Time & Task Management",
+   "Effective Teams",
+   "Workplace Legislation",
+   "Office & Working Practices",
+   "Security & File Management",
+   "Customer Care",
+   "Meetings & Events",
+   "Communication & Research",
+   "Spreadsheets",
+   "Databases",
+   "Word Processing",
+   "Presentations, E-mail & E-diary",
+   "Exam Skills"
+  ],
+  "opt_in_topics": [
+   "Exam Skills"
+  ],
+  "not_key_terms": [
+   "Spot it"
+  ],
+  "search_hint": "Nothing found. Try a shorter word, e.g. 'GDPR', 'Gantt', 'lookup' or 'agenda'.",
+  "encouragement": [
+   "Nice one. Every session moves weak cards up a box.",
+   "Done! The ones you missed come back first next time.",
+   "Good work. Short and often beats one giant cram.",
+   "Session complete. That's time and task management in action.",
+   "Another session in the bank. Little and often wins.",
+   "Well played. Missed cards are not failures, they're your to-do list."
+  ],
+  "links": [
+   {
+    "name": "Higher Administration and IT: official course page",
+    "url": "https://www.sqa.org.uk/sqa/47918.html",
+    "note": "The official page from SQA (now Qualifications Scotland): course spec, specimen paper and course reports."
+   },
+   {
+    "name": "Official past papers and marking instructions (last 5 years)",
+    "url": "https://www.sqa.org.uk/pastpapers/findpastpaper.htm?subject=Administration+and+IT&level=NH",
+    "note": "Real exams with the marking instructions. Every question from 2022 to 2026 is also in this app."
+   },
+   {
+    "name": "Higher Admin and IT course specification (PDF)",
+    "url": "https://www.sqa.org.uk/sqa/files_ccc/higher-course-spec-ait.pdf",
+    "note": "Pages 4 to 7 list everything the exam and assignment can test. Pages 16 to 34 give the detail."
+   },
+   {
+    "name": "Specimen question paper with marking instructions (PDF)",
+    "url": "https://www.sqa.org.uk/files_ccc/HigherSQPAdministrationandIT.pdf",
+    "note": "A full practice paper written by SQA, with how it would be marked."
+   },
+   {
+    "name": "2026 course report: what examiners said (PDF)",
+    "url": "https://www.sqa.org.uk/sqa/files_ccc/2026-h-course-report-ait.pdf",
+    "note": "Weak spots: team stages, ergonomics (describe, don't just name), complaints procedures, Freedom of Information."
+   },
+   {
+    "name": "2025 course report: what examiners said (PDF)",
+    "url": "https://www.sqa.org.uk/sqa/files_ccc/2025-h-course-report-admin-it.pdf",
+    "note": "Main lessons: solve each case-study issue once, know meeting documents, start nested IFs with the biggest value."
+   },
+   {
+    "name": "2027 exam timetable (PDF)",
+    "url": "https://www.sqa.org.uk/sqa/files_ccc/nq-2027-exam-timetable.pdf",
+    "note": "Higher Admin and IT: Tuesday 27 April 2027, 1:00pm to 2:30pm."
+   },
+   {
+    "name": "Understanding Standards: Higher Administration and IT",
+    "url": "https://www.understandingstandards.org.uk/Subjects/Administration/higher",
+    "note": "Real candidate answers with examiner comments explaining the marks. The 2026 report recommends it."
+   },
+   {
+    "name": "ICO: UK GDPR guide for organisations",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/",
+    "note": "The official regulator's plain-English guide to data protection."
+   }
+  ]
+ },
+ "marking": {
+  "command_words": {
+   "outline": "OUTLINE: short, separate statements. 1 mark each. There are NO development marks, so don't expand. Write more separate points instead.",
+   "describe": "DESCRIBE: make relevant factual points (features or characteristics). 1 mark per point, and +1 if you develop it or give an example.",
+   "discuss": "DISCUSS: more than naming. Each point needs some discussion (what it leads to, why it matters). +1 for developing it or giving an example. If it says advantages AND disadvantages, or employee AND organisation, cover both.",
+   "justify": "JUSTIFY: give good REASONS for the choice or decision. '...because... This means...'. +1 for developing a reason.",
+   "compare": "COMPARE: 1 mark per point of comparison. Compare the SAME point for both: 'X... whereas Y...' or 'Both...'. Never just describe one, then the other."
+  },
+  "ignore_words": [
+   "organisation",
+   "organisations",
+   "employee",
+   "employees",
+   "staff",
+   "administrative",
+   "assistant",
+   "senior",
+   "information",
+   "business",
+   "company"
+  ]
+ },
+ "sorter": {
+  "title": "Command word sorter",
+  "instructions": "Which command word was this answer written for? (These are the 5 command words in SQA's Higher Admin and IT marking instructions.)",
+  "bins": [
+   {
+    "name": "Outline",
+    "tip": "OUTLINE: short, separate statements. 1 mark each. No development marks."
+   },
+   {
+    "name": "Describe",
+    "tip": "DESCRIBE: factual points about features. +1 for developing a point or giving an example."
+   },
+   {
+    "name": "Discuss",
+    "tip": "DISCUSS: points with discussion of what they lead to, often both sides."
+   },
+   {
+    "name": "Justify",
+    "tip": "JUSTIFY: good reasons for a choice or decision: 'because... this means...'."
+   },
+   {
+    "name": "Compare",
+    "tip": "COMPARE: the same point for both things: 'whereas' or 'both'."
+   }
+  ],
+  "items": [
+   {
+    "id": "S01",
+    "text": "Measurable: the target can be counted, so you know if it has been met.",
+    "answer": "Outline",
+    "why": "One short statement per mark. SMART targets were an Outline question in SQA 2026 Q7."
+   },
+   {
+    "id": "S02",
+    "text": "Hacking: accessing a computer system without permission is illegal.",
+    "answer": "Outline",
+    "why": "A brief statement of one offence. SQA 2025 Q9 asked you to outline 2 offences."
+   },
+   {
+    "id": "S03",
+    "text": "A focus group gives instant feedback, whereas an online survey takes time for customers to complete and staff to collate.",
+    "answer": "Compare",
+    "why": "The same point (speed of feedback) for both methods, joined with 'whereas'."
+   },
+   {
+    "id": "S04",
+    "text": "Both formal minutes and action minutes record who was present at the meeting.",
+    "answer": "Compare",
+    "why": "A similarity counts as a comparison too. Start it with 'Both'."
+   },
+   {
+    "id": "S05",
+    "text": "Written communication gives a permanent record, whereas verbal communication leaves no lasting record and can be forgotten.",
+    "answer": "Compare",
+    "why": "One point (keeping a record), two sides. This is from the style of SQA 2026 Q3."
+   },
+   {
+    "id": "S06",
+    "text": "An agenda should be sent out because it lets attendees prepare. This means the discussions are more focused and decisions are made faster.",
+    "answer": "Justify",
+    "why": "A reason FOR using the document ('because'), then a development ('This means')."
+   },
+   {
+    "id": "S07",
+    "text": "Delegating is important because it frees the manager to focus on more important tasks, so deadlines are more likely to be met.",
+    "answer": "Justify",
+    "why": "Gives a reason the decision is a good one, then develops it."
+   },
+   {
+    "id": "S08",
+    "text": "An open plan office is a good choice because staff can share equipment such as printers, which reduces the cost of buying extra machines.",
+    "answer": "Justify",
+    "why": "A reason supporting the decision, with a specific cost saving (SQA does not accept just 'saves costs')."
+   },
+   {
+    "id": "S09",
+    "text": "Video conferencing lets staff join from any location, which saves travel costs. However, it depends on everyone having a reliable internet connection, or people get cut off.",
+    "answer": "Discuss",
+    "why": "Points with what they lead to, on BOTH sides (advantages and disadvantages)."
+   },
+   {
+    "id": "S10",
+    "text": "A strong leader can delegate effectively by matching tasks to team members' skills. This improves the quality of work and lets the leader focus on bigger issues.",
+    "answer": "Discuss",
+    "why": "A point that is more than naming, then developed with its effects."
+   },
+   {
+    "id": "S11",
+    "text": "Social media lets a business reply to customers quickly, which can improve its reputation, but negative comments are public and can put off new customers.",
+    "answer": "Discuss",
+    "why": "Discussion of effects for and against."
+   },
+   {
+    "id": "S12",
+    "text": "A buddy system pairs a new employee with a more experienced colleague at the same level. The buddy can be asked for help, for example when using the new database.",
+    "answer": "Describe",
+    "why": "A factual point about the feature, then an example for the development mark."
+   },
+   {
+    "id": "S13",
+    "text": "Adjustable chairs and desks can be set to suit each worker, which reduces the risk of back pain.",
+    "answer": "Describe",
+    "why": "Describes an aspect of an ergonomic office and develops it. Just naming 'chairs' would get nothing."
+   },
+   {
+    "id": "S14",
+    "text": "A section break splits a document into parts, so the cover page can be portrait while the table pages are landscape.",
+    "answer": "Describe",
+    "why": "Says what the feature does, with an example. SQA 2024 Q6(b)."
+   },
+   {
+    "id": "S15",
+    "text": "Job share: two people split the hours and duties of one full-time job.",
+    "answer": "Outline",
+    "why": "A single brief statement, which is all an Outline mark needs."
+   }
+  ]
+ },
+ "revision_topics": {
+  "units": [
+   {
+    "topic": "Role of the Administrator",
+    "name": "Role of the Administrator",
+    "groups": [
+     {
+      "name": "The two roles",
+      "pattern": "^(senior )?administrative assistant$|duties of"
+     },
+     {
+      "name": "Recruitment documents",
+      "pattern": "job description|person specification"
+     },
+     {
+      "name": "Skills and importance",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Time & Task Management",
+    "name": "Time & Task Management",
+    "groups": [
+     {
+      "name": "Planning aids",
+      "pattern": "to-do|priorities list|action plan|gantt|e-diary|personal development|smart"
+     },
+     {
+      "name": "Time stealers",
+      "pattern": "time steal"
+     },
+     {
+      "name": "Monitoring progress",
+      "pattern": "monitor|buddy|appraisal|double check|sample check"
+     },
+     {
+      "name": "Benefits, consequences and delegation",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Effective Teams",
+    "name": "Effective Teams",
+    "groups": [
+     {
+      "name": "Team formation (Tuckman)",
+      "pattern": "tuckman|^forming|^storming|^norming|^performing|^adjourning"
+     },
+     {
+      "name": "Belbin team roles",
+      "pattern": "belbin"
+     },
+     {
+      "name": "Features, skills and benefits",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Workplace Legislation",
+    "name": "Workplace Legislation",
+    "groups": [
+     {
+      "name": "Health and safety",
+      "pattern": "health|safety|risk assessment|first.aid|fire|display screen|employer|employee|improvement notice"
+     },
+     {
+      "name": "Other laws",
+      "pattern": "computer misuse|freedom of information|foi|copyright"
+     },
+     {
+      "name": "Data protection (UK GDPR)",
+      "pattern": "gdpr|data subject|data breach"
+     },
+     {
+      "name": "Training staff",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Office & Working Practices",
+    "name": "Office & Working Practices",
+    "groups": [
+     {
+      "name": "Office layout",
+      "pattern": "open plan|cellular|hot-desk|breakout|clear desk"
+     },
+     {
+      "name": "Ergonomics",
+      "pattern": "ergonomic"
+     },
+     {
+      "name": "Flexible working",
+      "pattern": "flexible|homeworking|job share|flexitime|compressed|technology that enables"
+     },
+     {
+      "name": "Morale and wellbeing",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Security & File Management",
+    "name": "Security & File Management",
+    "groups": [
+     {
+      "name": "Keeping data secure",
+      "pattern": "confidential|security|encryption|firewall|access level|ransomware|two-factor|failing to keep"
+     },
+     {
+      "name": "File management",
+      "pattern": "file|naming|version|housekeeping|backup|read-only"
+     },
+     {
+      "name": "Networks and storage",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Customer Care",
+    "name": "Customer Care",
+    "groups": [
+     {
+      "name": "Customer care policy",
+      "pattern": "^customer care$|policy|mission|vision|service standard|complaints procedure|loyalty"
+     },
+     {
+      "name": "Monitoring and evaluating",
+      "pattern": "research|survey|focus group|mystery|suggestion|websites|social media|faq"
+     },
+     {
+      "name": "Benefits and consequences",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Meetings & Events",
+    "name": "Meetings & Events",
+    "groups": [
+     {
+      "name": "Meeting documents",
+      "pattern": "notice of meeting|agenda|minutes|evaluation form|itinerary"
+     },
+     {
+      "name": "Roles and duties",
+      "pattern": "chairperson|admin assistant"
+     },
+     {
+      "name": "Meeting terms",
+      "pattern": "quorum|aocb|matters arising|motion|casting vote"
+     },
+     {
+      "name": "Planning events",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Communication & Research",
+    "name": "Communication & Research",
+    "groups": [
+     {
+      "name": "Research and reliable information",
+      "pattern": "reliab|primary|research"
+     },
+     {
+      "name": "Barriers",
+      "pattern": "barrier"
+     },
+     {
+      "name": "Communication methods",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Spreadsheets",
+    "name": "Spreadsheets",
+    "groups": [
+     {
+      "name": "Lookups and IFs",
+      "pattern": "lookup|\\bif\\b|nested"
+     },
+     {
+      "name": "Functions",
+      "pattern": "countif|sumif|counta|countblank|round|percentage"
+     },
+     {
+      "name": "Cell references",
+      "pattern": "absolute|named"
+     },
+     {
+      "name": "Analysing and presenting data",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Databases",
+    "name": "Databases",
+    "groups": [
+     {
+      "name": "Structure",
+      "pattern": "relational|primary key|foreign key|relationship|validation"
+     },
+     {
+      "name": "Queries",
+      "pattern": "query|criteria|wildcard|between|operator|calculated"
+     },
+     {
+      "name": "Forms, reports and exporting",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Word Processing",
+    "name": "Word Processing",
+    "groups": [
+     {
+      "name": "Page layout",
+      "pattern": "break|header|footer|first page|watermark|printing"
+     },
+     {
+      "name": "References",
+      "pattern": "contents|footnote|bookmark|style"
+     },
+     {
+      "name": "Documents, forms and merging",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Presentations, E-mail & E-diary",
+    "name": "Presentations, E-mail & E-diary",
+    "groups": [
+     {
+      "name": "Presentations",
+      "pattern": "slide|speaker|hyperlink|animation|loop|presentation|multimedia"
+     },
+     {
+      "name": "E-mail",
+      "pattern": "mail|cc and bcc|automated"
+     },
+     {
+      "name": "E-diary",
+      "pattern": "."
+     }
+    ]
+   },
+   {
+    "topic": "Exam Skills",
+    "name": "Exam Skills",
+    "groups": [
+     {
+      "name": "Command words",
+      "pattern": "command word"
+     },
+     {
+      "name": "Exam and assignment technique",
+      "pattern": "."
+     }
+    ]
+   }
+  ]
+ }
+}
